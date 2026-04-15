@@ -1,0 +1,120 @@
+---
+title: Core Features Guide
+description: Explore the essential features of the platform, from tech stack management to collaboration tools, to streamline your client projects.
+---
+
+## Overview
+
+Joe Pearson provides all your client context in one place with intuitive dashboards, goals tracking, notes organization, and custom surveys. You build comprehensive tech stacks, collaborate via kanban boards, document insights, and gather feedback seamlessly. These features help you manage client projects efficiently without scattered tools.
+
+<Columns cols={2}>
+  <Card title="Tech Stack Dashboards" icon="database" href="#tech-stack">
+    Visualize applications, integrations, spend, and licenses in one view.
+  </Card>
+  <Card title="Kanban Boards" icon="layout" href="#kanban">
+    Track goals and initiatives with drag-and-drop collaboration.
+  </Card>
+  <Card title="Notes & Documentation" icon="file-text" href="#notes">
+    Organize project notes and attach them to goals or tech items.
+  </Card>
+  <Card title="Custom Surveys" icon="clipboard-list" href="#surveys">
+    Create forms, send to clients, and analyze responses directly.
+  </Card>
+</Columns>
+
+## Tech Stack Dashboards
+
+Build and view complete client tech landscapes. Track applications, integrations, licenses, spend, and renewal dates to identify opportunities.
+
+<Steps>
+  <Step title="Create a Client Dashboard" icon="plus">
+    Navigate to the Clients section and select `New Client`. Enter details like name and industry.
+  </Step>
+  <Step title="Add Applications" icon="package">
+    Click `Add Application` and input name, vendor, category, monthly spend, and renewal date.
+  </Step>
+  <Step title="Map Integrations" icon="link">
+    Connect apps via the integration builder. Visualize flows with auto-generated maps.
+  </Step>
+  <Step title="Review Analytics" icon="bar-chart">
+    Use built-in tools to spot duplicates, gaps, and cost savings.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Invite clients to view their dashboard with read-only access for transparency.
+</Callout>
+
+## Kanban Boards for Goals
+
+Organize client initiatives on customizable kanban boards. Stages like `To Do`, `In Progress`, and `Done` keep everyone aligned.
+
+<Tabs>
+  <Tab title="Setup Board" icon="settings">
+    Create a board per client from the Goals tab. Customize columns and add swimlanes for priorities.
+  </Tab>
+  <Tab title="Add Goals" icon="target">
+    Drag cards between stages. Attach tech stack items, notes, and due dates.
+  </Tab>
+  <Tab title="Collaborate" icon="users">
+    Share with clients. Use comments and `@mentions` for updates.
+  </Tab>
+</Tabs>
+
+## Notes and Documentation
+
+Centralize all project insights. Link notes to tech items, goals, or surveys for context.
+
+- Create threaded notes with rich formatting.
+- Attach files, screenshots, or survey results.
+- Search across all client notes with full-text indexing.
+
+<Expandable title="Advanced Note Features" default-open="false">
+  Use templates for recurring check-ins. Export notes as PDF for reports.
+
+  ```markdown
+  ## Client Review Template
+  - Current goals: {list}
+  - Tech risks: {details}
+  - Next actions: {tasks}
+  ```
+</Expandable>
+
+## Custom Surveys and Analysis
+
+Gather client input with tailored forms. Analyze responses alongside tech stack data.
+
+| Survey Type | Use Case | Features |
+|-------------|----------|----------|
+| Tech Audit | Inventory current stack | Multiple choice, file uploads |
+| Goal Alignment | Quarterly reviews | Rating scales, open text |
+| Satisfaction | Post-project feedback | NPS scoring, analytics |
+
+<Steps>
+  <Step title="Build Survey" icon="edit-3">
+    Go to Surveys > `New Survey`. Add questions with drag-and-drop editor.
+  </Step>
+  <Step title="Send to Clients" icon="send">
+    Share via email or link. Track opens and submissions.
+  </Step>
+  <Step title="Analyze in Dashboard" icon="activity">
+    View aggregated responses integrated with tech stack visuals.
+  </Step>
+</Steps>
+
+<Callout kind="info">
+  Responses auto-populate dashboard analytics for deeper insights.
+</Callout>
+
+## Next Steps
+
+Explore these features hands-on. Start with a tech stack dashboard for your first client, then layer in goals and surveys.
+
+<Columns cols={2}>
+  <Card title="Quickstart" icon="book-open" href="/quickstart">
+    Set up your first client project.
+  </Card>
+  <Card title="Authentication" icon="shield" href="/authentication">
+    Secure access for teams and clients.
+  </Card>
+</Columns>

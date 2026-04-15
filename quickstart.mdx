@@ -1,0 +1,138 @@
+---
+title: Getting Started with Joe Pearson
+description: Set up your account quickly and take your first steps to create a workspace, add clients, and explore core tools.
+---
+
+## Prerequisites
+
+Before you begin, ensure you have:
+
+<Callout kind="info">
+- A valid email address for account creation
+- Browser support: Chrome 100+, Firefox 100+, or Safari 15+
+- No prior account needed—sign up is free
+</Callout>
+
+## Create Your Free Account
+
+Get started in under 2 minutes by signing up and verifying your email.
+
+<Steps>
+  <Step title="Visit the Sign-Up Page" icon="external-link">
+    Navigate to `https://app.joeperson.com/signup` and enter your email address and a secure password.
+  </Step>
+
+  <Step title="Verify Your Email" icon="mail">
+    Check your inbox for a verification email from Joe Pearson. Click the link to activate your account.
+  </Step>
+
+  <Step title="Sign In" icon="log-in">
+    Return to `https://app.joeperson.com/login`, enter your credentials, and access your dashboard.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Enable two-factor authentication immediately after sign-in for added security.
+</Callout>
+
+## Add Your First Client Workspace
+
+Workspaces organize client context like dashboards, goals, notes, and surveys.
+
+<Steps>
+  <Step title="Create New Workspace" icon="plus">
+    From the dashboard, click **New Workspace** and enter client details: name, industry, and contact email.
+  </Step>
+
+  <Step title="Configure Basics" icon="settings">
+    Set workspace permissions and add a description, such as "Tech consulting for Acme Corp".
+  </Step>
+
+  <Step title="Save and Enter" icon="arrow-right">
+    Save the workspace. You'll land in the client overview with empty dashboards ready to populate.
+  </Step>
+</Steps>
+
+## Set Up the Tech Stack Dashboard
+
+Populate the dashboard with applications, integrations, spend, and licenses.
+
+<Tabs>
+  <Tab title="Manual Entry" icon="edit-3">
+    In the workspace, select **Tech Stack Dashboard** > **Add Application**.
+
+    ```
+    Name: Slack
+    Category: Communication
+    Monthly Spend: $150
+    Renewal: 2024-12-01
+    Integrations: Google Workspace, Zoom
+    ```
+
+    Repeat for other tools like CRM or cloud services.
+  </Tab>
+
+  <Tab title="Bulk Import" icon="upload">
+    Use CSV import for multiple entries:
+
+    ````csv
+    Name,Category,Spend,Renewal,Integrations
+    Salesforce,CRM,$500,2025-03-15,"HubSpot,Google Sheets"
+    AWS,Cloud,$1200,2024-11-30,"Slack,Datadog"
+    ````
+
+    Upload via **Import CSV** button.
+  </Tab>
+</Tabs>
+
+## Invite Team Members or Clients
+
+Control access with role-based permissions.
+
+<Tabs>
+  <Tab title="Invite Team" icon="users">
+    Go to **Workspace Settings** > **Members** > **Invite**.
+
+    Enter email, select role (`admin`, `editor`, `viewer`), and send.
+  </Tab>
+
+  <Tab title="Invite Client" icon="user">
+    Use **Client Access** > **Share Workspace**.
+
+    Generate a limited invite link or email invite with `viewer` role for collaboration on goals and notes.
+  </Tab>
+</Tabs>
+
+## Basic Navigation Overview
+
+Familiarize yourself with the interface:
+
+<Columns cols={3}>
+  <Card title="Dashboards" icon="layout" href="#">
+    Central hub for tech stacks, spend analysis, and renewal tracking.
+  </Card>
+
+  <Card title="Goals & Kanban" icon="target" href="#">
+    Drag-and-drop boards for initiatives: To Do, In Progress, Done.
+  </Card>
+
+  <Card title="Notes & Surveys" icon="file-text" href="#">
+    Shared notes and custom forms to gather client feedback.
+  </Card>
+</Columns>
+
+## Next Steps
+
+<Callout kind="success">
+  You've set up your first workspace! Explore custom surveys next or dive into authentication for secure API access.
+</Callout>
+
+<Columns cols={2}>
+  <Card title="Custom Surveys" icon="clipboard-list" href="/guides">
+    Build forms to collect client input on goals and tech needs.
+  </Card>
+
+  <Card title="Authentication" icon="shield" href="/authentication" horizontal>
+    Secure your API integrations and team access.
+  </Card>
+</Columns>
