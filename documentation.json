@@ -1,5 +1,4 @@
 {
-  "name": "Joe Pearson",
   "template": "classic",
   "colors": {
     "light": {
@@ -23,6 +22,11 @@
                 "title": "Introduction",
                 "path": "introduction",
                 "icon": "home"
+              },
+              {
+                "title": "Getting Started Guide",
+                "path": "getting-started",
+                "icon": "map"
               },
               {
                 "title": "Quickstart",
@@ -122,5 +126,7 @@
         ]
       }
     ]
-  }
+  },
+  "title": "TechWisp AI",
+  "name": "TechWisp AI"
 }
